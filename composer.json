@@ -1,0 +1,23 @@
+{
+	"name": "abdelhamed/abdelhamed-product-ad-studio",
+	"description": "Development tooling (WPCS and PHPCompatibility) for Abdelhamed Product Ad Studio Ad Creatives.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=7.4"
+	},
+	"require-dev": {
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+		"phpcompatibility/phpcompatibility-wp": "^2.1",
+		"squizlabs/php_codesniffer": "^3.11",
+		"wp-coding-standards/wpcs": "^3.1"
+	},
+	"scripts": {
+		"phpcs": "phpcs"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	}
+}
